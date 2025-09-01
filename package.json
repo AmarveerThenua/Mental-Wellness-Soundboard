@@ -1,0 +1,41 @@
+{
+  "name": "mental-wellness-soundboard",
+  "version": "1.0.0",
+  "description": "A beautiful web-based tool designed to promote relaxation and reduce stress through calming ambient sounds",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "dev": "python -m http.server 8000",
+    "serve": "python -m http.server 8000"
+  },
+  "keywords": [
+    "mental-wellness",
+    "soundboard",
+    "relaxation",
+    "meditation",
+    "ambient-sounds",
+    "stress-relief",
+    "wellness",
+    "mindfulness"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/mental-wellness-soundboard.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/mental-wellness-soundboard/issues"
+  },
+  "homepage": "https://github.com/yourusername/mental-wellness-soundboard#readme",
+  "devDependencies": {},
+  "dependencies": {},
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead"
+  ]
+} 
